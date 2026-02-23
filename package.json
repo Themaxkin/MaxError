@@ -1,0 +1,23 @@
+{
+  "name": "max-error",
+  "version": "1.0.0",
+  "description": "This is an engineering package for automated error handling in Node.js, designed to make exception handling more elegant and efficient. It not only facilitates team collaboration but also effectively supports monitoring in production environments.",
+  "main": "js/MaxError.js",
+  "type": "module",
+  "scripts": {
+    "test": "vitest --run",
+    "test:watch": "vitest",
+    "start": "node test.js"
+  },
+  "keywords": [],
+  "author": "MaxKin",
+  "license": "ISC",
+  "packageManager": "pnpm@10.12.4",
+  "dependencies": {
+    "dayjs": "^1.11.19",
+    "javascript-obfuscator": "^5.1.0"
+  },
+  "devDependencies": {
+    "vitest": "^4.0.18"
+  }
+}
